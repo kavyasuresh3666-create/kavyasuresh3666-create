@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**kavyasuresh3666-create/kavyasuresh3666-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Kavitha S!
 
-Here are some ideas to get you started:
+### 🎓 Student | Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Passionate about learning technology.
+
+🌱 Currently exploring Programming and Web Development.
+
+🚀 Building my coding skills every day.
+
+### 🛠️ What I'm Learning
+- HTML
+- CSS
+- Python
+- Java
+
+### 🎯 My Goals
+- Become a skilled software developer.
+- Build creative projects.
+- Improve problem-solving skills.
+- Explore Open Source.
+
+### 🌐 Connect With Me
+- GitHub: @kavyasuresh3666-create
+
+### 💜 Thank You for Visiting!
